@@ -1,18 +1,102 @@
-p {
-	color: green;
-	font-family: Arial, Helvetica, sans-serif;
-	font-size:14px;
-	line-height: 16px;
-	width: 600px;
-	background-color: antiquewhite;
-	opacity: 0.3
-	padding: 10px;
-	margin: 10px;
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
 }
-h1,h2{
-	font-family: Arial, Helvetica, sans-serif;
-	color: darkblue;
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
-body{
-	background-image: url("slike/slika12.jpg");
+
+.index1 {
+    background-image: url(slike/pozadina.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 450px;
+}
+
+
+
+
+ul {
+    /*centriranje*/
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    padding: 20px;
+}
+
+li {
+    display: inline;
+    /*prikaz u jednom redu*/
+    background-color: rgb(61, 117, 70);
+    padding: 20px;
+
+}
+
+li:active {
+    background-color: rgb(6, 55, 28);
+}
+
+/*kada kliknemo na li mijenja se boja*/
+
+li a {
+    color: white;
+    font-family: "CabinSketch", sans-serif;
+    /*font-family: "Montserrat", sans-serif; */
+    text-transform: uppercase;
+}
+
+li a:link {
+    text-decoration: none;
+}
+
+li a:hover {
+    text-decoration: underline;
+}
+
+.index1 h1,.index1 h2,.index1 p{
+    text-align: center;
+}
+.index1 h1{
+    
+    margin-top: 100px;
+}
+
+/* 77777777777777777o meni777777777777777777777 */
+
+
+.omeni img{
+height: 300px;
+}
+
+.slike1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 50px;
+
+}
+
+.omeni iframe{
+    margin-top: 50px;
+}
+.vjezbe1{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+}
+.slike{
+    flex: 0 0 25%;
+    box-sizing:border-box ;
+    
+}
+.slike img{
+    height: 300px;
+    margin-top: 30px;
+    
 }
