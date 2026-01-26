@@ -100,3 +100,19 @@ height: 300px;
     margin-top: 30px;
     
 }
+@font-face {
+    font-family: 'IvonaPavic';
+    src: url('slike/IvonaPavic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* ---- 2. Primjena fonta samo na h1 i h2 ---- */
+h1, h2 {
+    font-family: 'IvonaPavic', sans-serif;
+}
+
+/* 2. Primjena fonta samo na ime, prezime i naslov */
+.custom-font {
+    font-family: 'MojFont', sans-serif; /* sans-serif kao fallback */
+}
